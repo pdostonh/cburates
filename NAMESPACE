@@ -1,0 +1,4 @@
+export(one_date_currency)
+export(multiple_dates_currencies)
+export(multiple_dates_currencies_plot)
+export(plot_one_day_all)

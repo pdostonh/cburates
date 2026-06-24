@@ -1,0 +1,13 @@
+\name{plot_one_day_all}
+
+\alias{plot_one_day_all}
+
+\title{Plot a day's exchange rate}
+
+\description{Plot a spesific day's exchange rate among multiple currencies, based on filters, as a horizontal bar chart.}
+
+\usage{plot_one_day_all()}
+
+\value{Plots a bar chart.}
+
+\examples{plot_one_day_all()}
