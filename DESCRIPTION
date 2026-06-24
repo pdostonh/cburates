@@ -1,6 +1,7 @@
 Package: cburates
 Title: CBU currency exchange rates
 Description: Downloads and processes some data on currency exchange rate against national so'm from the Central Bank of Uzbekistan.
+Video: https://youtu.be/etBzq4lTTyI
 Version: 1.0
 Authors@R: person("Dostonbek", email = "pdostonh@gmail.com", role = c("aut", "cre", "cph"))
 License: MIT + file LICENSE
