@@ -10,4 +10,8 @@
 
 \value{Plots a bar chart.}
 
+\arguments{
+  \item{date}{String of the date you want the data for}
+}
+
 \examples{plot_one_day_all()}
