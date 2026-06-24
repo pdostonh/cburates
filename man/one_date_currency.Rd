@@ -10,4 +10,9 @@
 
 \value{Returns the exchange rate for a given day on a given currency against uzbek so'm.}
 
+\arguments{
+  \item{currency}{Three letter character format code of currency}
+  \item{date}{String of the date you want the data for}
+}
+
 \examples{one_date_currency("EUR", "2024-05-01")}

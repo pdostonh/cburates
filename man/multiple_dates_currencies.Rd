@@ -10,4 +10,10 @@
 
 \value{Returns the exchange rate for multiple given days on the given currencies against uzbek so'm.}
 
+\arguments{
+  \item{currencies}{Vector of three letter character format code of currencies}
+  \item{start_date}{String of the date you want the data starting from}
+  \item{end_date}{String of the date you want the data end on}
+}
+
 \examples{multiple_dates_currencies(c("USD", "EUR"), "2025-03-29", "2025-04-02")}
